@@ -101,6 +101,7 @@
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" defer></script>
   <script src="./partials.js" defer></script>
+  <script src="./finder.js" defer></script>
 </head>
 <body>
 
@@ -122,6 +123,41 @@
     <p class="empty">Loading posts…</p>
   </div>
 </main>
+
+
+
+<!-- ============ IN-PAGE FINDER (Ctrl+F simulation) ============ -->
+
+<div id="finder" class="finder" role="search" aria-label="Find in page" hidden>
+  <input
+    id="finderInput"
+    class="finder__input"
+    type="text"
+    placeholder="Find in page…"
+    autocomplete="off"
+    spellcheck="false"
+    aria-label="Search text"
+  />
+  <span id="finderCount" class="finder__count" role="status" aria-live="polite">0/0</span>
+  <button id="finderPrev"  class="finder__btn" type="button" title="Previous (Shift+Enter)" aria-label="Previous match">↑</button>
+  <button id="finderNext"  class="finder__btn" type="button" title="Next (Enter)" aria-label="Next match">↓</button>
+  <button id="finderClose" class="finder__btn" type="button" title="Close (Esc)" aria-label="Close finder">✕</button>
+</div>
+
+<button
+  id="finderToggle"
+  class="finder-toggle"
+  type="button"
+  title="Find on page (Ctrl+F)"
+  aria-label="Find on page"
+  aria-expanded="false"
+>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+  </svg>
+</button>
 
 <!-- ============ SINGLE POST VIEW ============ -->
 <article class="article" id="post-view" hidden></article>

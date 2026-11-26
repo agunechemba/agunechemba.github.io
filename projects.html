@@ -36,6 +36,7 @@
 
   <link rel="stylesheet" href="./styles.css">
   <script src="./partials.js" defer></script>
+  <script src="./finder.js" defer></script>
 </head>
 
 <body>
@@ -48,21 +49,6 @@
     <h1>Projects</h1>
   </section>
 
-  <!-- Search -->
-  <div class="search-wrap">
-    <div class="search">
-      <svg class="search__icon" viewBox="0 0 24 24" fill="none"
-           stroke="currentColor" stroke-width="2"
-           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="11" cy="11" r="7"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
-      <input class="search__input" id="projectSearch" type="search"
-             placeholder="Find a project…" aria-label="Search projects"
-             autocomplete="off" />
-    </div>
-  </div>
-
   <section class="posts" id="projects">
     <p class="empty" id="loading">Loading projects…</p>
   </section>
@@ -72,47 +58,25 @@
 <div id="site-footer"></div>
 
 <script>
-  /* =========================================================
-     projects.html — inline script
-     ---------------------------------------------------------
-     NOTE: The year (<span id="year">) and the sticky-header
-     scroll state (#header.is-scrolled) are handled by
-     partials.js — do NOT duplicate that here. This script only
-     loads GitHub Pages projects into #projects.
-
-     The three elements this script touches — #projects,
-     #loading, #projectSearch — are static HTML, so it is safe
-     to run immediately at the end of <body>.
-     ========================================================= */
   (function () {
     'use strict';
 
     var grid    = document.getElementById('projects');
     var loading = document.getElementById('loading');
-    var input   = document.getElementById('projectSearch');
 
-    /* Defensive: bail out quietly if the page structure changes. */
-    if (!grid || !loading || !input) return;
+    if (!grid || !loading) return;
 
     var API       = 'https://api.github.com/users/agunechemba/repos?per_page=100';
     var CACHE_KEY = 'gh-pages-projects';
-    var CACHE_TTL = 60 * 60 * 1000; // 1 hour
+    var CACHE_TTL = 60 * 60 * 1000;
 
-    /* Escape text before injecting into HTML. */
     function esc(s) {
       return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
-        return {
-          '&': '&amp;',
-          '<': '&lt;',
-          '>': '&gt;',
-          '"': '&quot;',
-          "'": '&#39;'
-        }[c];
+        return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c];
       });
     }
 
     (async function loadGitHubPagesProjects() {
-      /* ---------- 1. Try cache ---------- */
       var repos = null;
       try {
         var cached = sessionStorage.getItem(CACHE_KEY);
@@ -120,38 +84,29 @@
           var parsed = JSON.parse(cached);
           if (Date.now() - parsed.ts < CACHE_TTL) repos = parsed.data;
         }
-      } catch (_) { /* ignore cache errors */ }
+      } catch (_) {}
 
-      /* ---------- 2. Fetch if needed ---------- */
       if (!repos) {
         try {
           var res = await fetch(API);
           if (!res.ok) throw new Error('GitHub API ' + res.status);
           var all = await res.json();
-          /* Keep only repos with Pages enabled,
-             exclude the main user-page repo itself. */
           repos = all.filter(function (r) {
             return r.has_pages && r.name !== 'agunechemba.github.io';
           });
-          sessionStorage.setItem(
-            CACHE_KEY,
-            JSON.stringify({ data: repos, ts: Date.now() })
-          );
+          sessionStorage.setItem(CACHE_KEY, JSON.stringify({ data: repos, ts: Date.now() }));
         } catch (err) {
           console.error(err);
-          loading.textContent =
-            'Could not load projects from GitHub. Please try again later.';
+          loading.textContent = 'Could not load projects from GitHub. Please try again later.';
           return;
         }
       }
 
-      /* ---------- 3. Empty state ---------- */
       if (!repos.length) {
         loading.textContent = 'No GitHub Pages projects found.';
         return;
       }
 
-      /* ---------- 4. Build cards ---------- */
       var cardsHTML = repos.map(function (r) {
         var url         = r.homepage || ('https://agunechemba.github.io/' + r.name + '/');
         var description = r.description || 'No description provided.';
@@ -181,34 +136,43 @@
 
       loading.remove();
       grid.insertAdjacentHTML('beforeend', cardsHTML);
-
-      /* ---------- 5. Search filter ---------- */
-      var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-
-      var empty = document.createElement('p');
-      empty.className = 'empty';
-      empty.hidden = true;
-      empty.textContent = 'No projects match your search.';
-      grid.appendChild(empty);
-
-      function applyFilter() {
-        var q = input.value.trim().toLowerCase();
-        var shown = 0;
-        cards.forEach(function (card) {
-          var match = card.textContent.toLowerCase().indexOf(q) !== -1;
-          card.hidden = !match;
-          if (match) shown++;
-        });
-        empty.hidden = shown !== 0;
-      }
-
-      input.addEventListener('input', applyFilter);
-
-      /* In case the user typed while the API was still loading. */
-      applyFilter();
     })();
   })();
 </script>
 
+<!-- ============ IN-PAGE FINDER (Ctrl+F simulation) ============ -->
+
+<div id="finder" class="finder" role="search" aria-label="Find in page" hidden>
+  <input
+    id="finderInput"
+    class="finder__input"
+    type="text"
+    placeholder="Find in page…"
+    autocomplete="off"
+    spellcheck="false"
+    aria-label="Search text"
+  />
+  <span id="finderCount" class="finder__count" role="status" aria-live="polite">0/0</span>
+  <button id="finderPrev"  class="finder__btn" type="button" title="Previous (Shift+Enter)" aria-label="Previous match">↑</button>
+  <button id="finderNext"  class="finder__btn" type="button" title="Next (Enter)" aria-label="Next match">↓</button>
+  <button id="finderClose" class="finder__btn" type="button" title="Close (Esc)" aria-label="Close finder">✕</button>
+</div>
+
+<button
+  id="finderToggle"
+  class="finder-toggle"
+  type="button"
+  title="Find on page (Ctrl+F)"
+  aria-label="Find on page"
+  aria-expanded="false"
+>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+  </svg>
+</button>
+
+   
 </body>
 </html>
