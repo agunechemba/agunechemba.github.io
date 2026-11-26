@@ -4,7 +4,7 @@
     "title": "How I Cleaned a Self-Healing WordPress Malware Infection Across Six Sites",
     "excerpt": "A self-healing infection kept resurrecting across six WordPress sites — how a database dump revealed the payload and one script finally wiped it for good.",
     "date": "2027-10-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 2
   },
   {
@@ -12,7 +12,7 @@
     "title": "7 Windows Command Prompt Commands IT Pros Use Every Day (That Most People Don’t Know)",
     "excerpt": "Seven built-in Windows commands for auditing group policy, recovering saved Wi-Fi passwords, checking disk health and changing user passwords — no extra tools required.",
     "date": "2021-04-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -20,7 +20,7 @@
     "title": "How I Set Up a New Windows Laptop With a Local Account (No Microsoft Account Required)",
     "excerpt": "Two tested workarounds for skipping the Microsoft account screen during Windows 11 setup — plus which one Microsoft has already started patching out.",
     "date": "2021-05-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -28,7 +28,7 @@
     "title": "The Magic of Programming — Now Live",
     "excerpt": "A free interactive storybook that turns programming basics into friendly stories for kids ages 5–11, complete with real code examples and progress tracking.",
     "date": "2027-09-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 2
   },
   {
@@ -36,7 +36,7 @@
     "title": "They tried to stiff me on a ₦3.2 million software project. Instead, they ended up paying me ₦2.7 million MORE and signing a monthly retainer.",
     "excerpt": "After a Port Harcourt school withheld payment on a ₦3.2m system, the author found a rogue developer skimming parents' fees — and turned the breach into a bigger invoice.",
     "date": "2027-08-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -44,7 +44,7 @@
     "title": "PHP, MySQL, JavaScript & HTML5 — All-in-One",
     "excerpt": "An interactive storybook adaptation of PHP, MySQL, JavaScript & HTML5 All-in-One For Dummies — a seven-book journey through the languages of the web, running entirely in the browser.",
     "date": "2027-07-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -52,7 +52,7 @@
     "title": "HTML, CSS & JavaScript — All-in-One",
     "excerpt": "An interactive storybook adaptation of HTML, CSS & JavaScript All-in-One For Dummies — a five-book journey from tools and HTML basics to Flexbox and Grid.",
     "date": "2027-06-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -60,7 +60,7 @@
     "title": "Coding with JavaScript",
     "excerpt": "An interactive storybook that teaches JavaScript to young programmers in three parts: Adventurers (5–8), Explorers (9–11), and Masters (12–13).",
     "date": "2027-05-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -68,7 +68,7 @@
     "title": "About Python Essentials",
     "excerpt": "A storybook introduction to Python for ages 5–13, built on the Zen of Python — three parts, fourteen chapters, and a little dictionary along the way.",
     "date": "2027-04-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -76,7 +76,7 @@
     "title": "About The Story of Code",
     "excerpt": "An interactive page-turning storybook that introduces young readers (5–13) to programming fundamentals in JavaScript, adapted from Eloquent JavaScript.",
     "date": "2027-03-01",
-    "tags": ["Education", "Humanities"],
+    "tags": ["Education"],
     "readTime": 3
   },
   {
@@ -84,7 +84,7 @@
     "title": "Student Spotlight: Adeleye Karyn's \"Tripple K\" Portfolio Project",
     "excerpt": "An 11-year-old's first portfolio page — why a simple, honest introduction to herself is a better lesson in web publishing than any polished tutorial project.",
     "date": "2027-02-01",
-    "tags": ["Education", "Technology"],
+    "tags": ["Education"],
     "readTime": 2
   },
   {
@@ -92,7 +92,7 @@
     "title": "About 30 Tiny Tales",
     "excerpt": "Thirty short stories that turn one big idea from computing into something small, warm, and memorable — for anyone who has ever wondered how the computer knows.",
     "date": "2027-01-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 3
   },
   {
@@ -100,7 +100,7 @@
     "title": "The Ladder of Learning in Britain",
     "excerpt": "A gentle storybook explanation of the four-step British education ladder — Nursery, Primary, Secondary, and University — written for young learners.",
     "date": "2026-12-01",
-    "tags": ["Education", "Humanities"],
+    "tags": ["Education"],
     "readTime": 3
   },
   {
@@ -116,7 +116,7 @@
     "title": "CBT — Computer-Based Testing Platform",
     "excerpt": "A practical look at building a CBT platform: question banks, timed sessions, scoring, and a calm exam-day experience.",
     "date": "2026-10-01",
-    "tags": ["Education", "Technology"],
+    "tags": ["Education"],
     "readTime": 6
   },
   {
@@ -124,7 +124,7 @@
     "title": "Remembering John Dewey: October 20, 1859 – June 1, 1952",
     "excerpt": "John Dewey argued that learning is doing. A short tribute to the pragmatist whose ideas still shape classrooms and code labs.",
     "date": "2026-10-20",
-    "tags": ["Education", "Humanities"],
+    "tags": ["Education"],
     "readTime": 5
   },
   {
@@ -132,7 +132,7 @@
     "title": "Remembering Dennis Ritchie: September 9, 1941 – October 12, 2011",
     "excerpt": "Dennis Ritchie gave us C and co-created Unix. A reminder that quiet tools often carry the loudest legacies.",
     "date": "2026-10-12",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -156,7 +156,7 @@
     "title": "GDG Lagos: Can Francis’s Idea Become Reality?",
     "excerpt": "A community idea is only as strong as its first volunteers. What it takes to move from a pitch to a repeatable meetup.",
     "date": "2026-07-28",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 5
   },
   {
@@ -164,7 +164,7 @@
     "title": "Happy Birthday Eich: Imagine being held responsible in 2014 for being a “nice guy” in 2008.",
     "excerpt": "Brendan Eich's birthday is a good excuse to separate a language from its creator and to think about context and accountability.",
     "date": "2026-07-04",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -172,7 +172,7 @@
     "title": "I Won a $16 Book: Why Developers Must See Beyond Building Projects",
     "excerpt": "A small book win becomes a big reminder: shipping projects is not the same as understanding the craft behind them.",
     "date": "2026-06-01",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 5
   },
   {
@@ -188,7 +188,7 @@
     "title": "Bill Gates: Coding Without a Safety Net",
     "excerpt": "Early coding had no undo button. Bill Gates' origin story is a lesson in resourcefulness and ruthless focus.",
     "date": "2026-05-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 5
   },
   {
@@ -204,7 +204,7 @@
     "title": "The Most Beautiful “Ugly” Gift in Tech: Happy Birthday Jean-Baptiste Kempf",
     "excerpt": "VLC is the beautiful ugly gift that plays almost anything. A birthday nod to Jean-Baptiste Kempf and practical open source.",
     "date": "2026-03-30",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -220,7 +220,7 @@
     "title": "The Flute and the Code: Why Many Programmers Are Becoming Unoka",
     "excerpt": "Unoka could talk a good game but would not do the work. A cautionary Igbo lens on programmers who polish excuses instead of shipping.",
     "date": "2026-03-21",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -228,7 +228,7 @@
     "title": "The Man Every Open Source Community Should Worship: Happy Birthday Richard Stallman",
     "excerpt": "Stallman's insistence on software freedom is uncomfortable and essential. Why open source communities still owe him a hearing.",
     "date": "2026-03-16",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -236,7 +236,7 @@
     "title": "Building the Avi Cenna Schools Website – From Idea to Reality in Under an Hour",
     "excerpt": "A school site does not need a quarter of planning if the scope is honest. How a clear idea became a working site in under an hour.",
     "date": "2026-02-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -244,7 +244,7 @@
     "title": "The Invisible Architect: Remembering Larry Tesler",
     "excerpt": "Larry Tesler made cut, copy, and paste feel obvious. A tribute to the invisible design choices we use every day.",
     "date": "2026-02-16",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 4
   },
   {
@@ -252,7 +252,7 @@
     "title": "The Hacker Who Taught Computers to Play Chess: A Birthday Tribute to Ken Thompson",
     "excerpt": "Ken Thompson built Unix and taught machines to play chess. A birthday tribute to one of computing's quiet giants.",
     "date": "2026-02-04",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -268,7 +268,7 @@
     "title": "Happy Birthday Linus Torvalds: The Father Of Modern Computers",
     "excerpt": "Linus Torvalds did not just write a kernel; he started a habit of collaboration that changed modern computing.",
     "date": "2025-12-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -284,7 +284,7 @@
     "title": "PPH Learners Playground (Python)",
     "excerpt": "A learners' playground should remove setup friction. How a Python playground helps beginners focus on logic, not installs.",
     "date": "2025-10-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -292,7 +292,7 @@
     "title": "Stop Being Scared of AI: Should You Still Learn to Code?",
     "excerpt": "AI can write code, but it cannot want to solve your problem. Why learning to code is still a durable human skill.",
     "date": "2025-09-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 7
   },
   {
@@ -300,7 +300,7 @@
     "title": "The Illusion of Freedom: The Lessons from AI and the Divine",
     "excerpt": "Freedom is not the absence of constraints; it is knowing which ones you chose. A philosophical detour through AI and faith.",
     "date": "2025-08-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 8
   },
   {
@@ -308,7 +308,7 @@
     "title": "Celebrating Excellence: Okiri Emmanuel Emerges as the Star of the Python Bootcamp!",
     "excerpt": "Recognition matters. A short celebration of a bootcamp standout and what consistent practice looks like from the outside.",
     "date": "2025-08-01",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 4
   },
   {
@@ -316,7 +316,7 @@
     "title": "My Journey From School Labs to Celebrated Tech Trainer ✨",
     "excerpt": "From school labs to training rooms: a personal path through curiosity, teaching, and the slow compounding of tech skills.",
     "date": "2025-07-28",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -332,7 +332,7 @@
     "title": "🤖 Tech Everywhere, Movement Nowhere: Why Smart Living Shouldn’t Replace Natural Exercise",
     "excerpt": "Convenience is not the same as wellbeing. A gentle argument for keeping natural movement in a smart-living world.",
     "date": "2025-06-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 5
   },
   {
@@ -340,7 +340,7 @@
     "title": "🎯 How to Set a Facebook Preview Image for Your Website",
     "excerpt": "Open Graph tags decide how your link looks on Facebook. A quick guide to preview images that actually render.",
     "date": "2025-05-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -372,7 +372,7 @@
     "title": "🚀 How JSON Was Born: How Douglas Crockford Created JSON",
     "excerpt": "JSON won because it was boring, small, and obvious. The origin story of Douglas Crockford's data format.",
     "date": "2025-03-15",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -380,7 +380,7 @@
     "title": "One Key to a Successful and Stress-Free Career in Programming",
     "excerpt": "The key is not typing speed; it is reducing ambiguity. How clearer questions lead to calmer programming careers.",
     "date": "2025-02-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 5
   },
   {
@@ -388,7 +388,7 @@
     "title": "AI Generate 100% Human Like Voices: JavaScript Notes for Professionals, Free E-Book Download!",
     "excerpt": "AI voices are getting uncomfortably good. Plus a free JavaScript notes e-book for developers who prefer reading to scrolling.",
     "date": "2025-01-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -396,7 +396,7 @@
     "title": "🏆 Celebrating Excellence: Meet the Programming Whiz Kids of Clasam Schools!",
     "excerpt": "Young programmers deserve real audiences. A celebration of Clasam Schools learners and the confidence that comes from building.",
     "date": "2024-12-01",
-    "tags": ["Education", "Humanities"],
+    "tags": ["Education"],
     "readTime": 4
   },
   {
@@ -432,19 +432,19 @@
     "readTime": 4
   },
   {
-  "slug": "demystifying-mas-activation-script",
-  "title": "Demystifying the MAS Activation Script: A Step-by-Step Guide",
-  "excerpt": "A step-by-step guide breaking down exactly what the Microsoft Activation Scripts (MAS) tool does, where to run the command, and what happens when you navigate its menu.",
-  "date": "2024-07-01",
-  "tags": ["Technology"],
-  "readTime": 5
-},
+    "slug": "demystifying-mas-activation-script",
+    "title": "Demystifying the MAS Activation Script: A Step-by-Step Guide",
+    "excerpt": "A step-by-step guide breaking down exactly what the Microsoft Activation Scripts (MAS) tool does, where to run the command, and what happens when you navigate its menu.",
+    "date": "2024-07-01",
+    "tags": ["Technology"],
+    "readTime": 5
+  },
   {
     "slug": "why-mac-has-terminal-app",
     "title": "Why Your Mac Has a “Terminal” App (And What Happened to the Real Ones)",
     "excerpt": "The Terminal app is a window into an older computing world. Why it survived and what happened to the physical terminals it replaced.",
     "date": "2024-06-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -452,7 +452,7 @@
     "title": "🎂 The Devil’s Number: A Story About William Kahan on His Special Day",
     "excerpt": "William Kahan made floating-point arithmetic less dangerous. A birthday story about precision, standards, and the devil in the details.",
     "date": "2024-06-05",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -460,7 +460,7 @@
     "title": "Exploring Igbo Market Days Across Communities – And How I Built a Flexible Calendar Web App",
     "excerpt": "Market days are social infrastructure. How community calendars differ, and how a flexible web app can hold those rhythms.",
     "date": "2024-05-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 7
   },
   {
@@ -468,7 +468,7 @@
     "title": "Beyond the Code: Empowering the Next Generation of Web Innovators with AI",
     "excerpt": "Teaching web innovation with AI means teaching judgment, not just prompts. How to empower learners without outsourcing thinking.",
     "date": "2024-04-28",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -476,7 +476,7 @@
     "title": "🚀 The Grammar Of Code: Why Learning to Code is Just Learning a New Grammar",
     "excerpt": "Syntax is grammar; problem-solving is composition. A reassuring reframe for anyone who thinks code is a foreign language.",
     "date": "2024-03-01",
-    "tags": ["Education", "Technology"],
+    "tags": ["Education"],
     "readTime": 5
   },
   {
@@ -500,7 +500,7 @@
     "title": "🎨 Personal Blog: The Day My 6-Year-Old Taught Me Colours",
     "excerpt": "A child's colour choices can dismantle adult assumptions. A small personal story about design, play, and seeing freshly.",
     "date": "2023-12-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 4
   },
   {
@@ -508,7 +508,7 @@
     "title": "From Basics to Brilliance: Why Learning Vanilla JavaScript Matters",
     "excerpt": "Frameworks change; the platform persists. Why vanilla JavaScript is still the best way to understand what your tools are doing.",
     "date": "2023-11-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -540,15 +540,15 @@
     "title": "Happy Birthday Ekene: The Boy Who Taught the World to Code",
     "excerpt": "A birthday tribute to a young coder whose curiosity became a teaching spark for others.",
     "date": "2023-07-28",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 4
   },
-   {
+  {
     "slug": "polymorphism-explained-to-a-7-year-old",
     "title": "Polymorphism Explained to a 7-Year-Old",
     "excerpt": "Two everyday analogies — a forest chief giving one command, and an auntie with many roles — that make polymorphism click without any jargon.",
     "date": "2023-07-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 2
   },
   {
@@ -556,7 +556,7 @@
     "title": "How Social Media Preview Works - JavaScript substring()",
     "excerpt": "Preview text is a substring problem with social consequences. How JavaScript substring() helps generate clean link previews.",
     "date": "2023-06-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -564,7 +564,7 @@
     "title": "🧾 How to Get a Remita Payment Link After Generating RRR",
     "excerpt": "Generating an RRR is only half the job. How to turn a Remita reference into a payment link customers can actually use.",
     "date": "2023-05-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -572,7 +572,7 @@
     "title": "🤖 Will Robots Take All Our Jobs? A Conversation Worth Having…",
     "excerpt": "Automation changes tasks before it replaces jobs. A calmer conversation about robots, work, and what humans still do best.",
     "date": "2023-04-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 7
   },
   {
@@ -588,7 +588,7 @@
     "title": "A Short Walk Through a Simple Students Management System",
     "excerpt": "A students management system is a CRUD app with real consequences. A short walk through records, validation, and usable screens.",
     "date": "2023-02-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -596,7 +596,7 @@
     "title": "Do Web Developers Need a Stack? Or Is Vanilla Enough?",
     "excerpt": "A stack is a tool, not an identity. When vanilla is enough, and when a stack earns its weight.",
     "date": "2023-01-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -604,7 +604,7 @@
     "title": "🎉 Let’s Build a Simple Quiz Game for Kids Using HTML, CSS and JavaScript",
     "excerpt": "A quiz game is a friendly first project. Build questions, score, and feedback with plain HTML, CSS, and JavaScript.",
     "date": "2022-06-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -612,7 +612,7 @@
     "title": "🧰 Hidden Computer Hacks Your IT Technician Doesn’t Want You to Know!",
     "excerpt": "Small shortcuts save real time. A handful of harmless computer tricks your technician probably assumes you already know.",
     "date": "2022-04-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -620,7 +620,7 @@
     "title": "PPH Learners Playground: A Lightweight, Offline-first Web-based Code Editor",
     "excerpt": "An offline-first code editor removes the network from the learning loop. How a lightweight playground keeps beginners moving.",
     "date": "2021-12-01",
-    "tags": ["Education", "Technology"],
+    "tags": ["Education"],
     "readTime": 5
   },
   {
@@ -628,7 +628,7 @@
     "title": "🚀 Empowering the Next Generation of Programmers: The Journey of Ekene Agunechemba",
     "excerpt": "Teaching programmers is a journey of patience and proof. A personal look at building confidence in the next generation.",
     "date": "2021-07-28",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -652,7 +652,7 @@
     "title": "Clasam Schools — Official Website",
     "excerpt": "A school website should answer parent questions quickly. A short case study in clarity, navigation, and trust.",
     "date": "2021-02-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -660,7 +660,7 @@
     "title": "The Tech Trainer’s Dilemma: Am I Falling Behind?",
     "excerpt": "Trainers feel the pace of tech too. How to stay current without chasing every new tool into exhaustion.",
     "date": "2021-01-01",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -676,7 +676,7 @@
     "title": "🟨 JavaScript PPH Learners Playground",
     "excerpt": "A JavaScript playground for learners: fewer setup steps, faster feedback, and more time spent thinking in code.",
     "date": "2020-11-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -692,7 +692,7 @@
     "title": "🕒 Build a Digital Clock with Time-Based Greeting (12-Hour Format with AM/PM)",
     "excerpt": "A digital clock is a perfect date-and-time exercise. Build a 12-hour clock with AM/PM and a greeting that changes by hour.",
     "date": "2020-09-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -700,7 +700,7 @@
     "title": "TaskFlow: Professional To-Do",
     "excerpt": "A to-do app is easy to clone and hard to make useful. What a professional TaskFlow needs beyond checkboxes.",
     "date": "2020-08-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 5
   },
   {
@@ -708,7 +708,7 @@
     "title": "🌿 The Tao Te Ching in Simple Words – A Gentle Journey Through 81 Bit Stories for Kids",
     "excerpt": "The Tao Te Ching is full of small parables. A gentle retelling of 81 bits for kids and tired developers.",
     "date": "2020-07-01",
-    "tags": ["Humanities", "Education"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -716,7 +716,7 @@
     "title": "💻 Project: Building a Simple Login Page with JavaScript Credentials",
     "excerpt": "A login page is a security lesson disguised as a beginner project. Build the UI, then learn why credentials deserve respect.",
     "date": "2020-06-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -732,7 +732,7 @@
     "title": "🛑 How to Stop Windows 10 Updates in Just 8 Steps",
     "excerpt": "Automatic updates are usually helpful, sometimes disruptive. A cautious eight-step guide for taking temporary control.",
     "date": "2020-04-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -740,7 +740,7 @@
     "title": "🌄 How to Set an Image as the Background of an HTML Page (Step-by-Step)",
     "excerpt": "Background images are a CSS problem, not an HTML one. A step-by-step guide to cover, position, and readability.",
     "date": "2020-03-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 3
   },
   {
@@ -748,7 +748,7 @@
     "title": "🕒 Build a Digital Clock with JavaScript + Time-Based Greeting",
     "excerpt": "Practice Date, setInterval, and DOM updates by building a clock that greets the user according to the hour.",
     "date": "2020-02-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -756,7 +756,7 @@
     "title": "🎯 Build a “Click the Circle” Game with HTML, CSS and JavaScript",
     "excerpt": "A tiny game teaches event handling and timing. Build a click-the-circle challenge with plain HTML, CSS, and JavaScript.",
     "date": "2020-01-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -772,7 +772,7 @@
     "title": "💡 The Accidental Inventor: How Grace Hopper Created the First Compiler",
     "excerpt": "Grace Hopper did not set out to invent the compiler; she set out to make programming less painful. A story of practical invention.",
     "date": "2019-12-09",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -780,7 +780,7 @@
     "title": "🧠 The Code Breakthrough at IBM: John Backus and the Invention of the Compiler",
     "excerpt": "John Backus and IBM turned machine instructions into a language problem. How the compiler changed who could program.",
     "date": "2019-12-03",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 6
   },
   {
@@ -828,7 +828,7 @@
     "title": "🧠 Write Better Code with the 5-S Philosophy",
     "excerpt": "Sort, simplify, standardize, sustain, and share. A practical 5-S philosophy for code that stays readable.",
     "date": "2019-06-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -844,7 +844,7 @@
     "title": "WPS Office Review: A Solid Alternative to Microsoft Office",
     "excerpt": "WPS Office is not a clone; it is a practical alternative. A review of compatibility, price, and everyday usability.",
     "date": "2019-04-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 5
   },
   {
@@ -876,7 +876,7 @@
     "title": "Zen Text Reader · calm voice",
     "excerpt": "A calm text reader is an accessibility tool and a focus tool. How a quiet reading experience can reduce cognitive noise.",
     "date": "2018-12-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
@@ -884,7 +884,7 @@
     "title": "Students Attendance Management System",
     "excerpt": "Attendance is simple data with complex edges. A short case study in building a dependable students attendance system.",
     "date": "2018-11-01",
-    "tags": ["Technology", "Education"],
+    "tags": ["Technology"],
     "readTime": 6
   },
   {
@@ -900,7 +900,7 @@
     "title": "How to Freeze Rows and Columns in Apache OpenOffice 4",
     "excerpt": "Freezing panes keeps headers visible. A quick guide to locking rows and columns in Apache OpenOffice 4.",
     "date": "2018-09-01",
-    "tags": ["Humanities", "Technology"],
+    "tags": ["Humanities"],
     "readTime": 3
   },
   {
@@ -908,7 +908,7 @@
     "title": "That Moment When Code Plays Tricks on You",
     "excerpt": "Debugging is humbling because code obeys exactly what you wrote. A light look at the tricks our own assumptions play.",
     "date": "2018-08-01",
-    "tags": ["Technology", "Humanities"],
+    "tags": ["Technology"],
     "readTime": 4
   },
   {
