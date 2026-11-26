@@ -34,6 +34,7 @@
   var lastQuery = '';
   var timer = null;
   var writeLock = false;
+  var observer = null;
 
   function clearHighlights() {
     if (!marks.length) return;
@@ -74,12 +75,32 @@
     return nodes;
   }
 
+  function reconnectObserver() {
+    if (!observer) return;
+    var roots = [
+      document.getElementById('posts'),
+      document.getElementById('post-view')
+    ].filter(Boolean);
+    roots.forEach(function (root) {
+      observer.observe(root, { childList: true, subtree: true });
+    });
+  }
+
   function runSearch(term) {
     writeLock = true;
+
+    // Our own highlight DOM edits must not re-trigger the observer.
+    if (observer) observer.disconnect();
+
     clearHighlights();
     lastQuery = term;
 
-    if (!term) { updateUI(); writeLock = false; return; }
+    if (!term) {
+      updateUI();
+      writeLock = false;
+      reconnectObserver();
+      return;
+    }
 
     var needle = term.toLowerCase();
     var nodes = collectTextNodes();
@@ -113,6 +134,7 @@
     else updateUI();
 
     writeLock = false;
+    reconnectObserver();
   }
 
   function setActive(index, smooth) {
@@ -211,18 +233,23 @@
     }
   }, true);
 
-  var contentRoots = [document.getElementById('posts'), document.getElementById('post-view')].filter(Boolean);
-  if (contentRoots.length && typeof MutationObserver === 'function') {
-    var observer = new MutationObserver(function () {
-      if (writeLock || finder.hidden || !input.value) return;
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        if (input.value) runSearch(input.value);
-      }, DEBOUNCE_MS);
-    });
-    contentRoots.forEach(function (root) {
-      observer.observe(root, { childList: true, subtree: true });
-    });
+  // Watch content roots for *real* content changes (post loaded, cards injected).
+  if (typeof MutationObserver === 'function') {
+    var contentRoots = [
+      document.getElementById('posts'),
+      document.getElementById('post-view')
+    ].filter(Boolean);
+
+    if (contentRoots.length) {
+      observer = new MutationObserver(function () {
+        if (writeLock || finder.hidden || !input.value) return;
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          if (input.value) runSearch(input.value);
+        }, DEBOUNCE_MS);
+      });
+      reconnectObserver();
+    }
   }
 
   window.PageFinder = {
