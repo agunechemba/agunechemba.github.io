@@ -1,5 +1,13 @@
 [
   {
+    "slug": "future-software-engineers-in-the-making",
+    "title": "Future Software Engineers in the making!",
+    "excerpt": "Three pupils from Sinclair Lewis Schools built a working multi-subject quiz app in HTML, CSS and JavaScript for Talent Week — proof of what young coders can ship.",
+    "date": "2027-11-01",
+    "tags": ["Education"],
+    "readTime": 2
+  },
+  {
     "slug": "how-i-cleaned-a-self-healing-wordpress-malware-infection-across-six-sites",
     "title": "How I Cleaned a Self-Healing WordPress Malware Infection Across Six Sites",
     "excerpt": "A self-healing infection kept resurrecting across six WordPress sites — how a database dump revealed the payload and one script finally wiped it for good.",
