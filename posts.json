@@ -1,9 +1,9 @@
-[
+[  
   {
-    "slug": "future-software-engineers-in-the-making",
-    "title": "Future Software Engineers in the making!",
-    "excerpt": "Three pupils from Sinclair Lewis Schools built a working multi-subject quiz app in HTML, CSS and JavaScript for Talent Week — proof of what young coders can ship.",
-    "date": "2027-11-01",
+    "slug": "introducing-the-pixel-quiz-app",
+    "title": "Introducing The Pixel Quiz App!",
+    "excerpt": "The Pixel Group — three Sinclair Lewis pupils — built an offline-capable, pixel-parrot-themed quiz app in HTML, CSS and JavaScript for Talent Week.",
+    "date": "2026-11-27",
     "tags": ["Education"],
     "readTime": 2
   },
