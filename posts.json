@@ -1,5 +1,13 @@
 [  
   {
+    "slug": "germ-theory-analogy",
+    "title": "So I listened to Dr. Thomas Cowan make a very simple, very persuasive case.",
+    "excerpt": "A walk through the house-and-garbage analogy for health — why it feels persuasive, and the question of whether it explains anything or just oversimplifies.",
+    "date": "2026-11-30",
+    "tags": ["Humanities"],
+    "readTime": 2
+  },
+  {
     "slug": "windows-command-systeminfo-your-pcs-quick-inventory-snapshot",
     "title": "Windows Command: systeminfo — Your PC’s Quick Inventory Snapshot",
     "excerpt": "A practical walkthrough of the built-in systeminfo command — what it reports, how to filter it down to the useful lines, and where it falls short.",
