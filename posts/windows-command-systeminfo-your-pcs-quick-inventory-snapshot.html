@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows Command: systeminfo — Your PC’s Quick Inventory Snapshot — Agunechemba</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="post-preview">
+  <article class="article__body">
+    <p>I have a command that’s easy to overlook but extremely handy when you need a fast snapshot of a Windows machine: <strong><code>systeminfo</code></strong>.</p>
+
+    <p>It’s a built-in Windows command that reports hardware, OS, patch, and uptime details—without installing anything.</p>
+
+    <h2>How to run <code>systeminfo</code></h2>
+
+    <p>Open <strong>Command Prompt</strong> or <strong>PowerShell</strong>, type:</p>
+
+    <pre><code>systeminfo</code></pre>
+
+    <p>Then press Enter.</p>
+
+    <p>It usually works without admin rights, but running it from an <strong>elevated prompt</strong> can give you more complete results in some environments.</p>
+
+    <h2>What <code>systeminfo</code> shows</h2>
+
+    <p>The output includes a useful mix of system details:</p>
+
+    <ul>
+      <li><strong>Host Name</strong></li>
+      <li><strong>OS Name / Version / Build</strong> — for example, Windows 11 Pro and the build number</li>
+      <li><strong>System Manufacturer / Model</strong></li>
+      <li><strong>BIOS version and date</strong></li>
+      <li><strong>Processor(s)</strong> — CPU model and count</li>
+      <li><strong>Total Physical Memory</strong> — installed RAM</li>
+      <li><strong>Virtual Memory</strong> details</li>
+      <li><strong>Network adapters</strong> and IP information</li>
+      <li><strong>Hotfixes installed</strong> — Windows updates</li>
+      <li><strong>Original Install Date</strong></li>
+      <li><strong>System Boot Time</strong> — useful for calculating uptime</li>
+      <li><strong>Time Zone / locale</strong></li>
+      <li><strong>Domain or Workgroup</strong></li>
+    </ul>
+
+    <h2>Why it’s useful</h2>
+
+    <p><code>systeminfo</code> is great for quick troubleshooting and inventory checks. Use it to:</p>
+
+    <ul>
+      <li>Confirm the Windows version and build during support calls.</li>
+      <li>Check installed RAM and CPU details.</li>
+      <li>See when Windows was installed and when the PC last booted.</li>
+      <li>Verify whether a specific update or hotfix is installed.</li>
+      <li>Collect basic system details for tickets or asset records.</li>
+    </ul>
+
+    <h2>Get just the useful lines</h2>
+
+    <p>The full output can be long. If you only want the key details, filter it:</p>
+
+    <pre><code>systeminfo | findstr /C:"OS Name" /C:"OS Version" /C:"System Boot Time" /C:"Total Physical Memory" /C:"Original Install Date"</code></pre>
+
+    <p>That gives you a compact summary you can paste into a ticket or note.</p>
+
+    <h2>Important caveats</h2>
+
+    <p>A few things to keep in mind:</p>
+
+    <ul>
+      <li><strong>It can be slow.</strong> <code>systeminfo</code> queries WMI and may take several seconds to return.</li>
+      <li><strong>It shows total RAM, not current RAM usage.</strong> For live memory usage, use Task Manager or:
+
+        <pre><code>Get-CimInstance Win32_OperatingSystem | Select-Object TotalVisibleMemorySize,FreePhysicalMemory</code></pre>
+      </li>
+      <li><strong>Output labels are locale-dependent.</strong> The <code>findstr</code> example above assumes English Windows. On other locales, adjust the filter text to match the local labels.</li>
+      <li><strong>Uptime isn’t a single field.</strong> Calculate it from <strong>System Boot Time</strong>.</li>
+      <li><strong>PowerShell alternative:</strong> <code>Get-ComputerInfo</code> is a modern option, though it can also be slow.</li>
+    </ul>
+
+    <h2>Bottom line</h2>
+
+    <p><code>systeminfo</code> is best thought of as a <strong>quick Windows/PC inventory and troubleshooting snapshot</strong>—not a live performance monitor. When you need OS version, RAM, install date, boot time, or patch details in a hurry, it’s one of the simplest tools already on the machine.</p>
+  </article>
+</body>
+</html>
