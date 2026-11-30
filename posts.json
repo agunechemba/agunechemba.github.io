@@ -1,5 +1,13 @@
 [  
   {
+    "slug": "windows-command-systeminfo-your-pcs-quick-inventory-snapshot",
+    "title": "Windows Command: systeminfo — Your PC’s Quick Inventory Snapshot",
+    "excerpt": "A practical walkthrough of the built-in systeminfo command — what it reports, how to filter it down to the useful lines, and where it falls short.",
+    "date": "2027-12-01",
+    "tags": ["Technology"],
+    "readTime": 3
+  },
+  {
     "slug": "introducing-the-pixel-quiz-app",
     "title": "Introducing The Pixel Quiz App!",
     "excerpt": "The Pixel Group — three Sinclair Lewis pupils — built an offline-capable, pixel-parrot-themed quiz app in HTML, CSS and JavaScript for Talent Week.",
