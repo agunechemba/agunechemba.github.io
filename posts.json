@@ -3,7 +3,7 @@
     "slug": "windows-command-systeminfo-your-pcs-quick-inventory-snapshot",
     "title": "Windows Command: systeminfo — Your PC’s Quick Inventory Snapshot",
     "excerpt": "A practical walkthrough of the built-in systeminfo command — what it reports, how to filter it down to the useful lines, and where it falls short.",
-    "date": "2027-12-01",
+    "date": "2021-06-01",
     "tags": ["Technology"],
     "readTime": 3
   },
@@ -11,7 +11,7 @@
     "slug": "introducing-the-pixel-quiz-app",
     "title": "Introducing The Pixel Quiz App!",
     "excerpt": "The Pixel Group — three Sinclair Lewis pupils — built an offline-capable, pixel-parrot-themed quiz app in HTML, CSS and JavaScript for Talent Week.",
-    "date": "2027-11-01",
+    "date": "2026-12-01",
     "tags": ["Education"],
     "readTime": 2
   },
@@ -19,7 +19,7 @@
     "slug": "how-i-cleaned-a-self-healing-wordpress-malware-infection-across-six-sites",
     "title": "How I Cleaned a Self-Healing WordPress Malware Infection Across Six Sites",
     "excerpt": "A self-healing infection kept resurrecting across six WordPress sites — how a database dump revealed the payload and one script finally wiped it for good.",
-    "date": "2027-10-01",
+    "date": "2027-01-01",
     "tags": ["Technology"],
     "readTime": 2
   },
@@ -43,7 +43,7 @@
     "slug": "the-magic-of-programming",
     "title": "The Magic of Programming — Now Live",
     "excerpt": "A free interactive storybook that turns programming basics into friendly stories for kids ages 5–11, complete with real code examples and progress tracking.",
-    "date": "2027-09-01",
+    "date": "2021-07-01",
     "tags": ["Technology"],
     "readTime": 2
   },
@@ -51,7 +51,7 @@
     "slug": "they-tried-to-stiff-me-on-a-3-2-million-software-project",
     "title": "They tried to stiff me on a ₦3.2 million software project. Instead, they ended up paying me ₦2.7 million MORE and signing a monthly retainer.",
     "excerpt": "After a Port Harcourt school withheld payment on a ₦3.2m system, the author found a rogue developer skimming parents' fees — and turned the breach into a bigger invoice.",
-    "date": "2027-08-01",
+    "date": "2027-03-01",
     "tags": ["Technology"],
     "readTime": 4
   },
@@ -59,7 +59,7 @@
     "slug": "php-mysql-javascript-html5-all-in-one",
     "title": "PHP, MySQL, JavaScript & HTML5 — All-in-One",
     "excerpt": "An interactive storybook adaptation of PHP, MySQL, JavaScript & HTML5 All-in-One For Dummies — a seven-book journey through the languages of the web, running entirely in the browser.",
-    "date": "2027-07-01",
+    "date": "2021-08-01",
     "tags": ["Technology"],
     "readTime": 6
   },
@@ -67,7 +67,7 @@
     "slug": "html-css-javascript-all-in-one",
     "title": "HTML, CSS & JavaScript — All-in-One",
     "excerpt": "An interactive storybook adaptation of HTML, CSS & JavaScript All-in-One For Dummies — a five-book journey from tools and HTML basics to Flexbox and Grid.",
-    "date": "2027-06-01",
+    "date": "2021-09-01",
     "tags": ["Technology"],
     "readTime": 5
   },
@@ -75,7 +75,7 @@
     "slug": "coding-with-javascript",
     "title": "Coding with JavaScript",
     "excerpt": "An interactive storybook that teaches JavaScript to young programmers in three parts: Adventurers (5–8), Explorers (9–11), and Masters (12–13).",
-    "date": "2027-05-01",
+    "date": "2021-10-01",
     "tags": ["Technology"],
     "readTime": 5
   },
@@ -83,7 +83,7 @@
     "slug": "python-essentials",
     "title": "About Python Essentials",
     "excerpt": "A storybook introduction to Python for ages 5–13, built on the Zen of Python — three parts, fourteen chapters, and a little dictionary along the way.",
-    "date": "2027-04-01",
+    "date": "2021-11-01",
     "tags": ["Technology"],
     "readTime": 4
   },
@@ -91,7 +91,7 @@
     "slug": "the-story-of-code",
     "title": "About The Story of Code",
     "excerpt": "An interactive page-turning storybook that introduces young readers (5–13) to programming fundamentals in JavaScript, adapted from Eloquent JavaScript.",
-    "date": "2027-03-01",
+    "date": "2022-01-01",
     "tags": ["Education"],
     "readTime": 3
   },
@@ -107,7 +107,7 @@
     "slug": "thirty-tiny-tales",
     "title": "About 30 Tiny Tales",
     "excerpt": "Thirty short stories that turn one big idea from computing into something small, warm, and memorable — for anyone who has ever wondered how the computer knows.",
-    "date": "2027-01-01",
+    "date": "2022-02-01",
     "tags": ["Technology"],
     "readTime": 3
   },
@@ -115,7 +115,7 @@
     "slug": "ladder-of-learning-britain",
     "title": "The Ladder of Learning in Britain",
     "excerpt": "A gentle storybook explanation of the four-step British education ladder — Nursery, Primary, Secondary, and University — written for young learners.",
-    "date": "2026-12-01",
+    "date": "2022-03-01",
     "tags": ["Education"],
     "readTime": 3
   },
