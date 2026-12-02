@@ -8,6 +8,164 @@
 </head>
 <body class="post-preview">
   <article class="article__body">
+
+
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Definitions -->
+  <defs>
+    <!-- Gradient for the sky -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87CEEB" />
+      <stop offset="100%" stop-color="#E0F7FA" />
+    </linearGradient>
+    <!-- Gradient for the grass -->
+    <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A5D6A7" />
+      <stop offset="100%" stop-color="#66BB6A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <!-- Sky -->
+  <rect width="500" height="500" fill="url(#skyGrad)" />
+  
+  <!-- Sun -->
+  <circle cx="80" cy="80" r="45" fill="#FFEB3B" />
+  <!-- Sun Rays -->
+  <path d="M80 15 L80 5 M80 145 L80 155 M15 80 L5 80 M145 80 L155 80 M35 35 L25 25 M125 125 L135 135 M35 125 L25 135 M125 35 L135 25" stroke="#FFEB3B" stroke-width="6" stroke-linecap="round" />
+  
+  <!-- Clouds -->
+  <path d="M120 100 Q140 80 160 100 Q180 90 190 110 L110 110 Q100 90 120 100 Z" fill="white" opacity="0.8" />
+  <path d="M350 60 Q370 40 390 60 Q410 50 420 70 L340 70 Q330 50 350 60 Z" fill="white" opacity="0.8" />
+  <path d="M420 120 Q435 105 450 120 Q465 110 475 125 L410 125 Q405 110 420 120 Z" fill="white" opacity="0.6" />
+
+  <!-- Ground -->
+  <path d="M0 400 Q250 360 500 400 L500 500 L0 500 Z" fill="url(#grassGrad)" />
+  
+  <!-- Ground Shadows -->
+  <ellipse cx="250" cy="450" rx="100" ry="20" fill="#4CAF50" opacity="0.4" />
+
+  <!-- Flowers -->
+  <g transform="translate(100, 440)">
+    <circle cx="0" cy="0" r="8" fill="#FFEB3B" />
+    <circle cx="0" cy="0" r="4" fill="#FF9800" />
+  </g>
+  <g transform="translate(400, 460)">
+    <circle cx="0" cy="0" r="8" fill="#FFEB3B" />
+    <circle cx="0" cy="0" r="4" fill="#FF9800" />
+  </g>
+  <g transform="translate(340, 430)">
+    <circle cx="0" cy="0" r="8" fill="#F44336" />
+    <circle cx="0" cy="0" r="4" fill="#FFEB3B" />
+  </g>
+  <g transform="translate(150, 470)">
+    <circle cx="0" cy="0" r="6" fill="#9C27B0" />
+    <circle cx="0" cy="0" r="3" fill="#FFEB3B" />
+  </g>
+
+  <!-- Butterfly -->
+  <g transform="translate(420, 160) rotate(-15)">
+    <path d="M0 0 Q15 -15 20 0 Q15 15 0 0 Z" fill="#E91E63" opacity="0.8" />
+    <path d="M0 0 Q-15 -15 -20 0 Q-15 15 0 0 Z" fill="#9C27B0" opacity="0.8" />
+    <circle cx="0" cy="0" r="3" fill="#212121" />
+    <path d="M0 0 L-5 -8 M0 0 L5 -8" stroke="#212121" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+
+  <!-- ================= CHILD ================= -->
+  
+  <!-- Child Shadow under feet -->
+  <ellipse cx="250" cy="430" rx="60" ry="10" fill="#388E3C" opacity="0.3" />
+
+  <!-- Left Leg -->
+  <path d="M230 330 L200 410" stroke="#1976D2" stroke-width="26" stroke-linecap="round" />
+  <!-- Right Leg -->
+  <path d="M270 330 L310 390" stroke="#1976D2" stroke-width="26" stroke-linecap="round" />
+  
+  <!-- Left Shoe -->
+  <ellipse cx="195" cy="415" rx="22" ry="14" fill="#424242" />
+  <path d="M175 415 Q195 425 215 415" stroke="#212121" stroke-width="3" fill="none" stroke-linecap="round" />
+  
+  <!-- Right Shoe -->
+  <ellipse cx="315" cy="395" rx="22" ry="14" fill="#424242" />
+  <path d="M295 395 Q315 405 335 395" stroke="#212121" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Torso / Shirt -->
+  <rect x="205" y="240" width="90" height="100" rx="35" fill="#FF7043" />
+  
+  <!-- Shirt Details (Heart) -->
+  <path d="M250 285 A8 8 0 0 0 242 285 A8 8 0 0 0 250 295 A8 8 0 0 0 258 285 A8 8 0 0 0 250 285 Z" fill="#F44336" />
+  <circle cx="250" cy="275" r="3" fill="#FFEB3B" />
+  <circle cx="240" cy="305" r="3" fill="#FFEB3B" />
+  <circle cx="260" cy="305" r="3" fill="#FFEB3B" />
+
+  <!-- Left Arm -->
+  <path d="M215 260 L155 200" stroke="#FFCC80" stroke-width="20" stroke-linecap="round" />
+  <!-- Left Sleeve -->
+  <path d="M215 260 L185 230" stroke="#FF7043" stroke-width="26" stroke-linecap="round" />
+  <!-- Left Hand -->
+  <circle cx="155" cy="200" r="12" fill="#FFCC80" />
+
+  <!-- Right Arm -->
+  <path d="M285 260 L345 200" stroke="#FFCC80" stroke-width="20" stroke-linecap="round" />
+  <!-- Right Sleeve -->
+  <path d="M285 260 L315 230" stroke="#FF7043" stroke-width="26" stroke-linecap="round" />
+  <!-- Right Hand -->
+  <circle cx="345" cy="200" r="12" fill="#FFCC80" />
+
+  <!-- Apple (Healthy Element) -->
+  <g transform="translate(145, 195)">
+    <!-- Apple Body -->
+    <circle cx="0" cy="0" r="20" fill="#E53935" />
+    <!-- Apple Highlight -->
+    <path d="M-10 -10 A 10 10 0 0 1 0 -15" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5" />
+    <!-- Stem -->
+    <path d="M0 -20 Q5 -30 10 -25" stroke="#4E342E" stroke-width="4" fill="none" stroke-linecap="round" />
+    <!-- Leaf -->
+    <path d="M0 -20 Q-5 -30 -10 -25 Q-5 -20 0 -20 Z" fill="#4CAF50" />
+  </g>
+
+  <!-- Neck -->
+  <rect x="235" y="220" width="30" height="30" fill="#FFCC80" />
+
+  <!-- Head / Face -->
+  <circle cx="250" cy="180" r="65" fill="#FFCC80" />
+  
+  <!-- Ears -->
+  <circle cx="185" cy="180" r="14" fill="#FFCC80" />
+  <circle cx="315" cy="180" r="14" fill="#FFCC80" />
+
+  <!-- Hair -->
+  <path d="M185 180 C185 90 315 90 315 180 C315 130 280 110 250 110 C220 110 185 130 185 180 Z" fill="#4E342E" />
+  <!-- Hair Tuft -->
+  <path d="M240 110 Q250 85 260 110" stroke="#4E342E" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M270 115 Q280 95 290 115" stroke="#4E342E" stroke-width="6" fill="none" stroke-linecap="round" />
+
+  <!-- Eyes -->
+  <!-- Left Eye -->
+  <circle cx="220" cy="180" r="9" fill="#212121" />
+  <circle cx="218" cy="178" r="3" fill="white" />
+  <!-- Right Eye -->
+  <circle cx="280" cy="180" r="9" fill="#212121" />
+  <circle cx="278" cy="178" r="3" fill="white" />
+
+  <!-- Cheeks (Rosy) -->
+  <circle cx="205" cy="195" r="12" fill="#FF8A80" opacity="0.6" />
+  <circle cx="295" cy="195" r="12" fill="#FF8A80" opacity="0.6" />
+
+  <!-- Nose -->
+  <path d="M248 190 Q250 195 252 190" stroke="#D84315" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Smile -->
+  <path d="M225 205 Q250 230 275 205" stroke="#D84315" stroke-width="5" fill="none" stroke-linecap="round" />
+  
+  <!-- Smile Details (Dimples) -->
+  <path d="M225 205 Q220 210 222 215" stroke="#D84315" stroke-width="3" fill="none" stroke-linecap="round" />
+  <path d="M275 205 Q280 210 278 215" stroke="#D84315" stroke-width="3" fill="none" stroke-linecap="round" />
+
+</svg>
+
+
+    
     <p>He asks you to "think like a six-year-old"—drop the science, drop the conditioning, just follow the logic. And honestly, that's exactly why it works. The argument is clean, intuitive, and built on everyday analogies.</p>
 
     <p>Cowan argues that what we call "disease" is not really disease. It's the body trying to clean itself out. Symptoms—pus, cough, mucus, fever, diarrhea, sweating—are not the problem. They're the therapy. They're the body's cleanup crew.</p>
