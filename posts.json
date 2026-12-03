@@ -1,5 +1,13 @@
 [  
   {
+    "slug": "donald-knuth-hexadecimal-dollar",
+    "title": "Donald Knuth, 88, is a professor emeritus at Stanford and a winner of the Turing Award, the \"Nobel Prize of computing.\"",
+    "excerpt": "Knuth has paid out $2.56 checks for typo reports since 1968 — but AI-assisted readers have flooded him with duplicates, and he's pausing to catch up.",
+    "date": "2027-02-01",
+    "tags": ["Technology"],
+    "readTime": 2
+  },
+  {
     "slug": "germ-theory-analogy",
     "title": "So I listened to Dr. Thomas Cowan make a very simple, very persuasive case.",
     "excerpt": "A walk through the house-and-garbage analogy for health — why it feels persuasive, and the question of whether it explains anything or just oversimplifies.",
@@ -107,7 +115,7 @@
     "slug": "student-spotlight-adeleye-karyns-tripple-k-portfolio-project",
     "title": "Student Spotlight: Adeleye Karyn's \"Tripple K\" Portfolio Project",
     "excerpt": "An 11-year-old's first portfolio page — why a simple, honest introduction to herself is a better lesson in web publishing than any polished tutorial project.",
-    "date": "2027-02-01",
+    "date": "2027-04-01",
     "tags": ["Education"],
     "readTime": 2
   },
