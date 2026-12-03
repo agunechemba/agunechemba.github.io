@@ -1,4 +1,12 @@
-[  
+[
+  {
+  "slug": "ai-without-dependence",
+  "title": "Using AI Without Becoming Dependent on It",
+  "excerpt": "A GitHub Community thread on keeping developer skills sharp while using AI tools — build fundamentals first, verify everything, and don't outsource architecture.",
+  "date": "2027-07-01",
+  "tags": ["Technology"],
+  "readTime": 3
+},
   {
   "slug": "js-digits-to-numbers",
   "title": "From Digits to Numbers and Back Again: A JavaScript Conversion Guide",
