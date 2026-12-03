@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows 10 100% Disk Usage Freezes: Causes and Community Fixes — Agunechemba</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="post-preview">
+  <article class="article__body">
+
+    <hr />
+
+    <p>A recent discussion on the Level1Techs Forums highlighted a common and frustrating Windows 10 issue: random system freezes caused by disk usage abruptly spiking to 100%. The original poster noted that even after disabling SysMain (Superfetch) and the Windows Search service, the problem reappeared after a few days, while CPU and RAM usage remained entirely normal.</p>
+
+    <p>Here is a breakdown of the community's insights regarding the root causes and potential solutions for this issue on Windows 10 22H2.</p>
+
+    <h3>Potential Causes and Fixes</h3>
+
+    <p><strong>1. Pagefile and RAM Management</strong><br />
+    Community members suggest the issue may occur when a drive struggles to purge old data and refill from cached RAM, particularly during RAM-intensive tasks like running virtual machines.</p>
+
+    <ul>
+      <li><strong>The Fix:</strong> Try manually setting the pagefile's minimum and maximum sizes to the exact same value to see if it stabilizes the system.</li>
+    </ul>
+
+    <p><strong>2. Drive Health</strong><br />
+    A failing drive is a primary suspect. Frequent 100% disk spikes coupled with unfulfilled I/O requests are classic symptoms of degrading hardware. Diagnostics on live Linux environments often confirm this by showing I/O stalls and device drops.</p>
+
+    <ul>
+      <li><strong>Caution:</strong> If a drive is failing, subjecting it to stress tests (like reading the entire raw surface) can cause it to go offline permanently, depending on the controller firmware.</li>
+    </ul>
+
+    <p><strong>3. Stalling Drivers</strong><br />
+    If the drive itself is healthy, the issue might be a stalling driver or interrupt service routine.</p>
+
+    <ul>
+      <li><strong>The Fix:</strong> Use monitoring tools like <strong>LatencyMon</strong> to check for stalling drivers. Additionally, <strong>Process Monitor</strong> can be used to observe I/O times and identify which files or processes are hanging (often pointing to unreachable system files like the pagefile).</li>
+    </ul>
+
+    <p><strong>4. The Windows I/O Scheduler</strong><br />
+    Some users report that the Windows NT I/O scheduler struggles with certain hardware configurations.</p>
+
+    <ul>
+      <li><strong>The Workaround:</strong> Switching the boot drive from an NVMe connection to a SATA connection. Some users report that Windows behaves significantly better on SATA drives, resolving the freezing issue entirely.</li>
+    </ul>
+
+    <p><strong>Source:</strong> <a href="https://forum.level1techs.com/t/windows-10-disk-usage-randomly-spikes-to-100-and-freezes-my-pc/261456/7">Level1Techs Forums - Windows 10 disk usage randomly spikes to 100% and freezes my PC</a></p>
+  </article>
+</body>
+</html>

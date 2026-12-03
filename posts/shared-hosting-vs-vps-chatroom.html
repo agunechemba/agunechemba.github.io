@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shared Hosting vs. VPS for an Online Socket Chatroom — Agunechemba</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="post-preview">
+  <article class="article__body">
+    <p>A developer on Nairaland recently asked what kind of hosting works best for an online socket chatroom—shared hosting or VPS. The thread’s answer was pretty clear: don’t use shared hosting for real-time chat.</p>
+
+    <p>Shared hosting puts your app on a server shared with other users, including the same IP. If your chatroom starts using too much CPU or server load, the host may throttle or suspend you with little warning. One commenter summed it up by saying shared hosting is fine for basic blogs, but it can struggle once traffic grows—and it’s a poor fit for chat apps that depend on open socket connections.</p>
+
+    <p>The recommended alternative was VPS hosting, with DigitalOcean mentioned as one option. A VPS gives you more control, better uptime, and room to scale as the chatroom grows. Another commenter later agreed, saying dedicated or solid VPS hosting works best for real-time chatrooms built with PHP or Node.js and WebSockets, and mentioned ServerMania as an option for scaling further.</p>
+
+    <p>The thread also brought up Pusher as a managed real-time WebSocket service. The idea is that Pusher handles the WebSocket infrastructure so you don’t have to set it up yourself, though you still need to integrate it and build the rest of your app. The original poster said PusherJS wasn’t giving him what he needed, but later clarified he would look into Pusher as a service provider.</p>
+
+    <p>One loose end: the OP also asked how to connect JavaScript to a PHP socket server on a live server and how to get the socket listening. Another member offered to help further by email, but the thread didn’t include a full step-by-step solution.</p>
+
+    <p><strong>Source:</strong> <a href="https://www.nairaland.com/7751243/which-hosting-server-good-hosting">Nairaland — “Which Hosting Server Is Good For Hosting An Online Socket Chatroom”</a></p>
+  </article>
+</body>
+</html>

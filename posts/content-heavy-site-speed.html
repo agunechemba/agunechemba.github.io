@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keeping Content-Heavy Sites Fast: A Practical Playbook — Agunechemba</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="post-preview">
+  <article class="article__body">
+    <p>Content-heavy websites rarely slow down overnight. More often, performance erodes one uncompressed image, one extra script, and one uncached query at a time. In a recent TechRepublic forum discussion, developers and site builders shared a practical set of habits for keeping large sites fast as content, traffic, and media grow.</p>
+
+    <p>Here’s the short version of their playbook.</p>
+
+    <h2>1. Measure before you optimize</h2>
+
+    <p>Start with data, not guesses. Audit your slowest and most-visited pages to see whether images, scripts, server response, or database queries are the real bottleneck. Browser Network tabs, PageSpeed insights, Core Web Vitals, and TTFB checks can keep you from spending effort in the wrong place.</p>
+
+    <h2>2. Fix images and media first</h2>
+
+    <p>Images are usually the biggest performance win on content-heavy sites.</p>
+
+    <ul>
+      <li>Serve images in modern formats such as WebP or AVIF.</li>
+      <li>Resize images to the dimensions they are actually displayed at.</li>
+      <li>Lazy-load below-the-fold images — but do <strong>not</strong> lazy-load the hero or largest above-the-fold image, as that can hurt LCP.</li>
+      <li>For video, use a poster image and load the player only when the visitor clicks play or scrolls to it.</li>
+    </ul>
+
+    <h2>3. Cache deliberately</h2>
+
+    <p>Caching helps most when it separates static from dynamic content.</p>
+
+    <ul>
+      <li>Cache static assets for long periods.</li>
+      <li>Use shorter lifetimes for pages and responses that change often.</li>
+      <li>Add a CDN for readers in different regions.</li>
+      <li>Verify that your cache is actually being hit — a misconfigured cache does nothing.</li>
+    </ul>
+
+    <h2>4. Look at the server and database before adding hardware</h2>
+
+    <p>Slow database queries, unindexed lookups, and pages rebuilt from scratch on every visit are common culprits on large sites. Category pages, search results, and related-post sections can trigger unnecessary queries. Caching those results or generating popular pages in advance often helps more than simply buying a bigger server.</p>
+
+    <h2>5. Rein in third-party scripts</h2>
+
+    <p>Chat widgets, analytics, and social embeds often load on every page even when nobody uses them. Load only what the page needs, defer the rest, and test on a real phone connection.</p>
+
+    <h2>6. Treat performance as ongoing work</h2>
+
+    <p>The most sustainable habit is a performance budget: compress and resize every new image before upload, check key pages monthly, and fix small regressions early. Most content-heavy sites don’t get slow in one day — they get slow one uncompressed upload at a time.</p>
+
+    <p>The recurring theme from the discussion: the biggest wins usually come from disciplined media handling, sensible caching, trimming unnecessary scripts, and fixing backend bottlenecks before throwing more hardware at the problem.</p>
+
+    <p><strong>Source:</strong> <a href="https://www.techrepublic.com/forums/discussions/how-can-developers-improve-performance-on-content-heavy-websites/">TechRepublic Web Development forum — “How can developers improve performance on content-heavy websites?”</a></p>
+  </article>
+</body>
+</html>
