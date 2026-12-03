@@ -1,5 +1,45 @@
 [  
   {
+  "slug": "js-digits-to-numbers",
+  "title": "From Digits to Numbers and Back Again: A JavaScript Conversion Guide",
+  "excerpt": "Four ways to turn digit characters into a number and back — explicit parseInt with a radix, the unary plus trick, and why parseInt and Number disagree on messy input.",
+  "date": "2022-12-01",
+  "tags": ["Technology"],
+  "readTime": 4
+},
+  {
+  "slug": "content-heavy-site-speed",
+  "title": "Keeping Content-Heavy Sites Fast: A Practical Playbook",
+  "excerpt": "A six-part playbook from a TechRepublic forum thread — measure first, fix media, cache deliberately, and treat performance as ongoing work rather than a one-off fix.",
+  "date": "2022-11-01",
+  "tags": ["Technology"],
+  "readTime": 3
+},
+  {
+  "slug": "shared-hosting-vs-vps-chatroom",
+  "title": "Shared Hosting vs. VPS for an Online Socket Chatroom",
+  "excerpt": "A Nairaland thread on hosting a real-time socket chatroom — why shared hosting falls over under load, and where VPS and managed WebSocket services fit in.",
+  "date": "2022-10-01",
+  "tags": ["Technology"],
+  "readTime": 2
+ },
+  {
+  "slug": "wordpress-bulk-sms",
+  "title": "Can WordPress Run a Bulk SMS Business?",
+  "excerpt": "A Nairaland thread weighs whether WordPress can power a bulk SMS platform — and why gateways, wallet ledgers and reconciliation matter more than the CMS itself.",
+  "date": "2022-09-01",
+  "tags": ["Technology"],
+  "readTime": 2
+ },
+  {
+    "slug": "web-design-journey-notes",
+    "title": "Still Learning, Still Building: Notes From My Web Design Journey",
+    "excerpt": "Field notes from building client sites at Grey Creatives — why design is only half the job, what actually goes wrong on launch, and why the paperwork matters.",
+    "date": "2022-08-01",
+    "tags": ["Technology"],
+    "readTime": 4
+  },
+  {
     "slug": "why-i5-can-beat-i7",
     "title": "Why an i5 Can Beat an i7: A Simple Guide to Laptop Processor Names",
     "excerpt": "Processor tiers and generation numbers don't tell the whole story — a guide to Intel's suffix letters, AMD's naming scheme, and why benchmarks beat badges.",
