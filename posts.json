@@ -1,5 +1,13 @@
 [
   {
+  "slug": "winget-install-office",
+  "title": "How to Install Microsoft Office / Microsoft 365 from the Command Line with winget",
+  "excerpt": "A command-line guide to installing Office with winget — the right package ID, the flags that matter, and the license and preview-build traps to watch for.",
+  "date": "2027-08-01",
+  "tags": ["Technology"],
+  "readTime": 4
+},
+  {
   "slug": "ai-without-dependence",
   "title": "Using AI Without Becoming Dependent on It",
   "excerpt": "A GitHub Community thread on keeping developer skills sharp while using AI tools — build fundamentals first, verify everything, and don't outsource architecture.",
