@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Install Microsoft Office / Microsoft 365 from the Command Line with winget — Agunechemba</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="post-preview">
+  <article class="article__body">
+    <p>Here is the complete blog post, including the concluding link to the Windows activation guide.</p>
+
+    <hr />
+
+    <p>If you want to install Microsoft Office or Microsoft 365 without clicking through download pages and installer screens, Windows Package Manager (<code>winget</code>) can do most of the work for you. The key is using the right package ID and understanding what the command actually installs.</p>
+
+    <p>Here’s a practical guide based on the conversation above.</p>
+
+    <hr />
+
+    <h2>1. First, make sure winget is available</h2>
+
+    <p><code>winget</code> ships with <strong>App Installer</strong> on Windows 10 and Windows 11. Open <strong>Command Prompt</strong> or <strong>PowerShell</strong> and check:</p>
+
+    <pre><code>winget --version</code></pre>
+
+    <p>If <code>winget</code> is not recognized, install or update <strong>App Installer</strong> from the Microsoft Store.</p>
+
+    <hr />
+
+    <h2>2. Search for the Office package</h2>
+
+    <p>Before installing, confirm the package ID:</p>
+
+    <pre><code>winget search "Microsoft Office"</code></pre>
+
+    <p>You can also inspect the package:</p>
+
+    <pre><code>winget show --id Microsoft.Office -e</code></pre>
+
+    <p>The <code>-e</code> flag means <strong>exact match</strong>.</p>
+
+    <hr />
+
+    <h2>3. Install Microsoft 365 Apps with one command</h2>
+
+    <p>Open <strong>Command Prompt</strong> or <strong>PowerShell</strong> as administrator and run:</p>
+
+    <pre><code>winget install --id Microsoft.Office -e</code></pre>
+
+    <p>To auto-accept source and package agreements:</p>
+
+    <pre><code>winget install --id Microsoft.Office -e --accept-package-agreements --accept-source-agreements</code></pre>
+
+    <p>This installs <strong>Microsoft 365 Apps for enterprise</strong>, not the consumer Home or Personal edition.</p>
+
+    <hr />
+
+    <h2>4. Important: You still need a license</h2>
+
+    <p>The <code>winget</code> command installs the Office applications, but it does <strong>not</strong> include a product key or subscription.</p>
+
+    <p>After installation, you must sign in with a Microsoft account that has a valid Microsoft 365 subscription to activate the apps.</p>
+
+    <p>If you need the consumer Home or Personal edition, it is usually better to install through your Microsoft account subscription page or the official Microsoft 365 setup process rather than relying on the <code>winget</code> enterprise package.</p>
+
+    <hr />
+
+    <h2>5. Optional flags</h2>
+
+    <h3>Silent installation</h3>
+
+    <pre><code>winget install --id Microsoft.Office -e --silent</code></pre>
+
+    <h3>Try forcing 32-bit Office</h3>
+
+    <pre><code>winget install --id Microsoft.Office -e --architecture x86</code></pre>
+
+    <p>Note: some users have reported that the architecture flag does not always guarantee a 32-bit install. If you specifically need 32-bit Office, use the <strong>Office Deployment Tool (ODT)</strong> with a configuration file for a reliable result.</p>
+
+    <hr />
+
+    <h2>6. Watch out for preview builds</h2>
+
+    <p>Some users have reported that the <code>winget</code> package for <code>Microsoft.Office</code> can install a <strong>Current Channel (Preview)</strong> build, which is intended for Insiders and may be less stable.</p>
+
+    <p>If you want to avoid preview builds, you can pin the package to a known stable version:</p>
+
+    <pre><code>winget pin add --id Microsoft.Office --source winget --exact --version &lt;stable-version&gt;</code></pre>
+
+    <p>Replace <code>&lt;stable-version&gt;</code> with the version you want to keep.</p>
+
+    <hr />
+
+    <h2>7. Install the new Outlook from the Microsoft Store</h2>
+
+    <p>If you specifically want the Store version of the new Outlook, use its Store ID:</p>
+
+    <pre><code>winget install -i -e --id=9NRX63209R7B --source=msstore --accept-package-agreements</code></pre>
+
+    <p>This is different from the full Microsoft 365 Apps package.</p>
+
+    <hr />
+
+    <h2>8. Troubleshooting</h2>
+
+    <p>If Office installs but behaves oddly, try repairing it:</p>
+
+    <p><strong>Settings → Apps → Installed apps → Microsoft 365 Apps → Modify → Quick Repair</strong></p>
+
+    <p>Also remember:</p>
+
+    <ul>
+      <li>Some installers still trigger <strong>UAC/admin prompts</strong>.</li>
+      <li><code>winget</code> can only install packages available in your configured sources.</li>
+      <li>It is not literally “any app” — only packages in the winget or Microsoft Store sources.</li>
+    </ul>
+
+    <hr />
+
+    <h2>Bottom line</h2>
+
+    <p>The one-command install is real:</p>
+
+    <pre><code>winget install --id Microsoft.Office -e</code></pre>
+
+    <p>But it installs the <strong>enterprise Microsoft 365 Apps package</strong>, requires a valid license for activation, and may sometimes pull a preview build. For most users, that is fine — just verify the package, run the command as administrator, and activate Office with your Microsoft 365 subscription afterward.</p>
+
+    <hr />
+
+    <p><strong>Related guide:</strong> If you also want to know how to activate Windows from the command line, check out this post:<br />
+    <a href="https://agunechemba.name.ng/#/post/demystifying-mas-activation-script">Demystifying MAS Activation Script</a></p>
+  </article>
+</body>
+</html>
