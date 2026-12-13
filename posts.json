@@ -1,5 +1,13 @@
 [
   {
+  "slug": "ai-wikipedia-cost",
+  "title": "When AI Uses Wikipedia Without Paying for It",
+  "excerpt": "AI companies train on Wikipedia and newsroom reporting while their readers drift away — an argument that free knowledge still has to be paid for by someone.",
+  "date": "2027-09-01",
+  "tags": ["Humanities"],
+  "readTime": 2
+},
+  {
   "slug": "winget-install-office",
   "title": "How to Install Microsoft Office / Microsoft 365 from the Command Line with winget",
   "excerpt": "A command-line guide to installing Office with winget — the right package ID, the flags that matter, and the license and preview-build traps to watch for.",
