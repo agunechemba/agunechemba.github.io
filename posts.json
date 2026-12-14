@@ -36,7 +36,7 @@
     "title": "PWA Experience: A Complete Guide For Web Developers",
     "excerpt": "Installability, offline caching, and service workers explained without the magic. A practical PWA guide for web developers.",
     "date": "2027-05-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 8
   },
   {
@@ -116,7 +116,7 @@
     "title": "Igbo Tales: Echoes from your Ancestors",
     "excerpt": "Folktales are portable memory. These Igbo stories carry warnings, humor, and lessons that survive the trip to the web.",
     "date": "2026-09-01",
-    "tags": ["Humanity"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -196,7 +196,7 @@
     "title": "Free WhatsApp and Email Marketing Alternative",
     "excerpt": "You do not need a big stack to stay in touch. A lightweight alternative for WhatsApp and email campaigns on a budget.",
     "date": "2026-03-01",
-    "tags": ["Humanity"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -220,7 +220,7 @@
     "title": "Building the Avi Cenna Schools Website – From Idea to Reality in Under an Hour",
     "excerpt": "A school site does not need a quarter of planning if the scope is honest. How a clear idea became a working site in under an hour.",
     "date": "2026-02-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -244,7 +244,7 @@
     "title": "Ancestral Calendar",
     "excerpt": "A calendar is a community's memory of time. Building an ancestral calendar means encoding market days, seasons, and stories.",
     "date": "2025-11-01",
-    "tags": ["Humanity"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -356,7 +356,7 @@
     "title": "🏆 Celebrating Excellence: Meet the Programming Whiz Kids of Clasam Schools!",
     "excerpt": "Young programmers deserve real audiences. A celebration of Clasam Schools learners and the confidence that comes from building.",
     "date": "2024-12-01",
-    "tags": ["Projects"],
+    "tags": ["Humanity"],
     "readTime": 4
   },
   {
@@ -372,7 +372,7 @@
     "title": "🚀 Google Apps Script Masterclass: Complete Series",
     "excerpt": "A complete series for automating Google Workspace with Apps Script, from first trigger to practical business workflows.",
     "date": "2024-10-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 7
   },
   {
@@ -380,7 +380,7 @@
     "title": "Doc Merger: Merge Spreadsheet Data into a Single Document",
     "excerpt": "Turn rows into a polished document without copy-paste. A Doc Merger workflow for templates, mail merges, and reports.",
     "date": "2024-09-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -388,7 +388,7 @@
     "title": "How to Mask Credit Cards in PHP Using substr()",
     "excerpt": "Masking is not encryption, but it is useful. A small PHP substr() example for hiding sensitive card digits in logs and UI.",
     "date": "2024-08-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -396,7 +396,7 @@
     "title": "Demystifying the MAS Activation Script: A Step-by-Step Guide",
     "excerpt": "A step-by-step guide breaking down exactly what the Microsoft Activation Scripts (MAS) tool does, where to run the command, and what happens when you navigate its menu.",
     "date": "2024-07-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -420,7 +420,7 @@
     "title": "Exploring Igbo Market Days Across Communities – And How I Built a Flexible Calendar Web App",
     "excerpt": "Market days are social infrastructure. How community calendars differ, and how a flexible web app can hold those rhythms.",
     "date": "2024-05-01",
-    "tags": ["Humanity"],
+    "tags": ["Projects"],
     "readTime": 7
   },
   {
@@ -476,7 +476,7 @@
     "title": "Create Your Own Sky with HTML Canvas: A Beginner’s Guide",
     "excerpt": "Canvas is a drawing board in the browser. A beginner-friendly guide to gradients, stars, and your first custom sky.",
     "date": "2023-10-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -548,7 +548,7 @@
     "title": "A Short Walk Through a Simple Students Management System",
     "excerpt": "A students management system is a CRUD app with real consequences. A short walk through records, validation, and usable screens.",
     "date": "2023-02-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -612,7 +612,7 @@
     "title": "🎉 Let’s Build a Simple Quiz Game for Kids Using HTML, CSS and JavaScript",
     "excerpt": "A quiz game is a friendly first project. Build questions, score, and feedback with plain HTML, CSS, and JavaScript.",
     "date": "2022-06-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -644,7 +644,7 @@
     "title": "About 30 Tiny Tales",
     "excerpt": "Thirty short stories that turn one big idea from computing into something small, warm, and memorable — for anyone who has ever wondered how the computer knows.",
     "date": "2022-02-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 3
   },
   {
@@ -668,7 +668,7 @@
     "title": "About Python Essentials",
     "excerpt": "A storybook introduction to Python for ages 5–13, built on the Zen of Python — three parts, fourteen chapters, and a little dictionary along the way.",
     "date": "2021-11-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -676,7 +676,7 @@
     "title": "Coding with JavaScript",
     "excerpt": "An interactive storybook that teaches JavaScript to young programmers in three parts: Adventurers (5–8), Explorers (9–11), and Masters (12–13).",
     "date": "2021-10-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -684,7 +684,7 @@
     "title": "HTML, CSS & JavaScript — All-in-One",
     "excerpt": "An interactive storybook adaptation of HTML, CSS & JavaScript All-in-One For Dummies — a five-book journey from tools and HTML basics to Flexbox and Grid.",
     "date": "2021-09-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -692,7 +692,7 @@
     "title": "PHP, MySQL, JavaScript & HTML5 — All-in-One",
     "excerpt": "An interactive storybook adaptation of PHP, MySQL, JavaScript & HTML5 All-in-One For Dummies — a seven-book journey through the languages of the web, running entirely in the browser.",
     "date": "2021-08-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -708,7 +708,7 @@
     "title": "The Magic of Programming — Now Live",
     "excerpt": "A free interactive storybook that turns programming basics into friendly stories for kids ages 5–11, complete with real code examples and progress tracking.",
     "date": "2021-07-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 2
   },
   {
@@ -756,7 +756,7 @@
     "title": "Clasam Schools — Official Website",
     "excerpt": "A school website should answer parent questions quickly. A short case study in clarity, navigation, and trust.",
     "date": "2021-02-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -772,7 +772,7 @@
     "title": "How I Created Scheduled Posts for a Jekyll Site on GitHub Pages",
     "excerpt": "GitHub Pages is static, but scheduling is still possible. How to publish Jekyll posts on time without a server.",
     "date": "2020-12-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -780,7 +780,7 @@
     "title": "🟨 JavaScript PPH Learners Playground",
     "excerpt": "A JavaScript playground for learners: fewer setup steps, faster feedback, and more time spent thinking in code.",
     "date": "2020-11-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -796,7 +796,7 @@
     "title": "🕒 Build a Digital Clock with Time-Based Greeting (12-Hour Format with AM/PM)",
     "excerpt": "A digital clock is a perfect date-and-time exercise. Build a 12-hour clock with AM/PM and a greeting that changes by hour.",
     "date": "2020-09-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -804,7 +804,7 @@
     "title": "TaskFlow: Professional To-Do",
     "excerpt": "A to-do app is easy to clone and hard to make useful. What a professional TaskFlow needs beyond checkboxes.",
     "date": "2020-08-01",
-    "tags": ["Humanity"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -820,7 +820,7 @@
     "title": "💻 Project: Building a Simple Login Page with JavaScript Credentials",
     "excerpt": "A login page is a security lesson disguised as a beginner project. Build the UI, then learn why credentials deserve respect.",
     "date": "2020-06-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -828,7 +828,7 @@
     "title": "🔧 Create a Contact Form That Saves to Google Sheets and Sends Emails (With HTML, JS and Apps Script)",
     "excerpt": "A contact form can be a full mini-app. Save to Sheets, send email, and add a success state with HTML, JS, and Apps Script.",
     "date": "2020-05-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 7
   },
   {
@@ -844,7 +844,7 @@
     "title": "🌄 How to Set an Image as the Background of an HTML Page (Step-by-Step)",
     "excerpt": "Background images are a CSS problem, not an HTML one. A step-by-step guide to cover, position, and readability.",
     "date": "2020-03-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 3
   },
   {
@@ -852,7 +852,7 @@
     "title": "🕒 Build a Digital Clock with JavaScript + Time-Based Greeting",
     "excerpt": "Practice Date, setInterval, and DOM updates by building a clock that greets the user according to the hour.",
     "date": "2020-02-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -860,7 +860,7 @@
     "title": "🎯 Build a “Click the Circle” Game with HTML, CSS and JavaScript",
     "excerpt": "A tiny game teaches event handling and timing. Build a click-the-circle challenge with plain HTML, CSS, and JavaScript.",
     "date": "2020-01-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -900,7 +900,7 @@
     "title": "Giving Your Website a Voice: ARIA-label for Accessibility",
     "excerpt": "ARIA labels help screen readers speak your interface. A short guide to labeling controls without over-labeling everything.",
     "date": "2019-10-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -956,7 +956,7 @@
     "title": "✅ Create a Contact Form That Saves to Google Sheets and Sends Emails – With Success Animation!",
     "excerpt": "A contact form feels finished when it responds. Add Sheets, email, and a success animation to close the feedback loop.",
     "date": "2019-03-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -972,7 +972,7 @@
     "title": "🎙📸🎥 Capture Sounds, Photos and Videos with HTML",
     "excerpt": "The browser can capture media without plugins. A tour of audio, photo, and video capture with HTML and JavaScript.",
     "date": "2019-01-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 5
   },
   {
@@ -980,7 +980,7 @@
     "title": "Zen Text Reader · calm voice",
     "excerpt": "A calm text reader is an accessibility tool and a focus tool. How a quiet reading experience can reduce cognitive noise.",
     "date": "2018-12-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
@@ -988,7 +988,7 @@
     "title": "Students Attendance Management System",
     "excerpt": "Attendance is simple data with complex edges. A short case study in building a dependable students attendance system.",
     "date": "2018-11-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 6
   },
   {
@@ -996,7 +996,7 @@
     "title": "How to Use Google Drive Images as a Source on Your Website",
     "excerpt": "Google Drive can host images for small sites, with caveats. How to use shareable Drive images without breaking your pages.",
     "date": "2018-10-01",
-    "tags": ["Technology"],
+    "tags": ["Projects"],
     "readTime": 4
   },
   {
