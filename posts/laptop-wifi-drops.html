@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laptop Keeps Dropping Wi-Fi? Fix It in 10 Steps — Agunechemba</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="post-preview">
+  <article class="article__body">
+    <p>Wi-Fi drops on a laptop are usually caused by a power-saving setting, a corrupted driver, a temporary Windows service glitch, or router interference. Work through these fixes from simplest to most advanced.</p>
+
+    <h2>First: Isolate the Problem</h2>
+
+    <p>If other devices on the same network also drop, the issue is likely the router or internet service. If only the laptop drops, continue with the laptop-specific fixes below.</p>
+
+    <h2>Windows Laptop Fixes</h2>
+
+    <h3>1. Restart the WLAN AutoConfig Service</h3>
+
+    <p>This is a quick early check that can clear a temporary Windows wireless-management glitch.</p>
+
+    <ol>
+      <li>Press <strong>Windows key + R</strong>, type <code>services.msc</code>, and press <strong>Enter</strong>.</li>
+      <li>Find <strong>WLAN AutoConfig</strong>.</li>
+      <li>Right-click it → <strong>Properties</strong>.</li>
+      <li>Set <strong>Startup type</strong> to <strong>Automatic</strong>.</li>
+      <li>If it is running, click <strong>Stop</strong>, then <strong>Start</strong>.</li>
+      <li>Click <strong>Apply</strong> → <strong>OK</strong>, then restart the laptop.</li>
+    </ol>
+
+    <p>If Wi-Fi is missing or the service won’t start, run these commands in an <strong>administrator Command Prompt</strong>:</p>
+
+    <pre><code>sc config WlanSvc depend= Ndisuio/RpcSs/Dhcp
+net start WlanSvc</code></pre>
+
+    <h3>2. Disable Wi-Fi Power Saving — Most Common Fix</h3>
+
+    <p>Windows may turn off the Wi-Fi adapter to save battery.</p>
+
+    <ol>
+      <li>Right-click <strong>Start</strong> → <strong>Device Manager</strong>.</li>
+      <li>Expand <strong>Network adapters</strong>.</li>
+      <li>Right-click your Wi-Fi adapter → <strong>Properties</strong>.</li>
+      <li>Open <strong>Power Management</strong> and uncheck <strong>“Allow the computer to turn off this device to save power.”</strong></li>
+    </ol>
+
+    <h3>3. Run the Network Troubleshooter</h3>
+
+    <p>Right-click the network icon in the system tray → <strong>Troubleshoot network</strong> or <strong>Troubleshoot problems</strong>.</p>
+
+    <h3>4. Reset the Network Stack</h3>
+
+    <p>Open <strong>Command Prompt as administrator</strong> and run:</p>
+
+    <pre><code>ipconfig /release
+ipconfig /renew
+ipconfig /flushdns
+netsh int ip reset
+netsh winsock reset</code></pre>
+
+    <p>Restart the laptop afterward.</p>
+
+    <h3>5. Forget and Reconnect to Wi-Fi</h3>
+
+    <p>Go to <strong>Settings → Network &amp; internet → Wi-Fi → Manage known networks</strong>, select your network, choose <strong>Forget</strong>, then reconnect with the password.</p>
+
+    <h2>Router and Environment Fixes</h2>
+
+    <h3>6. Switch Wi-Fi Bands</h3>
+
+    <p>Try the other band:</p>
+
+    <ul>
+      <li><strong>2.4 GHz</strong>: longer range, more interference.</li>
+      <li><strong>5 GHz</strong>: faster and often more stable, but shorter range.</li>
+    </ul>
+
+    <p>If the router uses band steering, disabling it and connecting to a dedicated 5 GHz network may help.</p>
+
+    <h3>7. Change the Wi-Fi Channel</h3>
+
+    <p>Log in to the router’s admin page and open <strong>Wi-Fi Settings</strong> or <strong>Wireless Settings</strong>.</p>
+
+    <ul>
+      <li>For <strong>2.4 GHz</strong>, try channels <strong>1, 6, or 11</strong>.</li>
+      <li>For <strong>5 GHz</strong>, try channels <strong>36, 40, 44, or 149</strong>.</li>
+    </ul>
+
+    <h2>Advanced and Hardware Options</h2>
+
+    <h3>8. Update, Roll Back, or Reinstall the Wi-Fi Driver</h3>
+
+    <p>In <strong>Device Manager</strong>, right-click the Wi-Fi adapter and choose:</p>
+
+    <ul>
+      <li><strong>Update driver</strong> — or download the latest driver from the laptop manufacturer’s site.</li>
+      <li><strong>Properties → Driver → Roll Back Driver</strong> — if the problem started after an update.</li>
+      <li><strong>Uninstall device</strong> — check <strong>delete the driver software</strong>, restart, and let Windows reinstall it.</li>
+    </ul>
+
+    <h3>9. Assign a Static IP Address</h3>
+
+    <p>If DHCP lease renewal is causing drops, set a static IP:</p>
+
+    <p><strong>Control Panel → Network and Sharing Center → Change adapter settings</strong> → right-click Wi-Fi → <strong>Properties</strong> → <strong>Internet Protocol Version 4 (TCP/IPv4)</strong> → <strong>Properties</strong> → <strong>Use the following IP address</strong>.</p>
+
+    <p>Enter the IP address, subnet mask, and default gateway from your router’s settings.</p>
+
+    <h3>10. Try a USB Wi-Fi Adapter</h3>
+
+    <p>If the internal Wi-Fi card is failing, a cheap USB Wi-Fi adapter is a simple workaround that bypasses the internal hardware.</p>
+  </article>
+</body>
+</html>
