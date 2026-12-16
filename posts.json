@@ -1,5 +1,13 @@
 [
   {
+  "slug": "top-ten-cmd-commands",
+  "title": "Top Ten CMD Commands Every Hacker Should Know",
+  "excerpt": "Ten Command Prompt commands for network diagnostics and system reconnaissance — what each one does and the usage syntax to run it.",
+  "date": "2027-10-01",
+  "tags": ["Technology"],
+  "readTime": 4
+},
+  {
     "slug": "ai-wikipedia-cost",
     "title": "When AI Uses Wikipedia Without Paying for It",
     "excerpt": "AI companies train on Wikipedia and newsroom reporting while their readers drift away — an argument that free knowledge still has to be paid for by someone.",
