@@ -1,4 +1,12 @@
 [
+  {
+  "slug": "pdf-filler",
+  "title": "PDF Filler: A Quiet, Browser-Based PDF Workspace",
+  "excerpt": "A locally-run PDF filling tool with text, signatures, stamps and undo/redo — no uploads, plus a link to try it and join the community.",
+  "date": "2028-01-01",
+  "tags": ["Projects"],
+  "readTime": 2
+},
 {
   "slug": "invisible-work",
   "title": "The Work Is the Work, Whether Anyone Pays for It",
