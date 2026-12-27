@@ -279,6 +279,14 @@
     "tags": ["Humanity"],
     "readTime": 5
   },
+    {
+  "slug": "cambridge-it-coursebook-refactor",
+  "title": "Just Wrapped Up a Major Refactor of the Cambridge International AS & A Level IT Coursebook (2nd Edition)",
+  "excerpt": "20 chapters, 6 parts, one syllabus-aligned rebuild — how the 9626 IT coursebook was refactored from the ground up, mapped to recall, application, and evaluation.",
+  "date": "2025-12-01",
+  "tags": ["Project"],
+  "readTime": 3
+},
   {
     "slug": "ancestral-calendar",
     "title": "Ancestral Calendar",
