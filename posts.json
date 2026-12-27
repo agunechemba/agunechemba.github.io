@@ -1,5 +1,13 @@
 [
   {
+  "slug": "read-processor-names",
+  "title": "How to Read a Processor Name Like a Pro (and Why \"i7 Is Faster Than i5\" Is a Myth)",
+  "excerpt": "A decoder for Intel and AMD processor names — the kitchen analogy, what each suffix letter means, and why generation beats the i5-or-i7 badge every time.",
+  "date": "2028-02-01",
+  "tags": ["Technology"],
+  "readTime": 4
+},
+  {
   "slug": "pdf-filler",
   "title": "PDF Filler: A Quiet, Browser-Based PDF Workspace",
   "excerpt": "A locally-run PDF filling tool with text, signatures, stamps and undo/redo — no uploads, plus a link to try it and join the community.",
