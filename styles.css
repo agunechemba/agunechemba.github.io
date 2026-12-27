@@ -673,8 +673,8 @@ body::before {
 @media (max-width: 620px) {
   .article__body img,
   .article__body svg {
-    max-width: calc(100% + 40px);   /* cancels the 20px side padding */
-    margin: 1.4em -20px;
+    max-width: 100%;
+    margin: 1.4em auto;   /* centred, no negative offset */
     max-height: none;
     border-radius: 0;
     border-left: 0;
@@ -688,19 +688,18 @@ body::before {
   }
 
   .article__body figure {
-    margin: 1.4em -20px;
+    margin: 1.4em auto;
   }
 
   .article__body figure img,
   .article__body figure svg {
-    margin: 0 0 0.7em;
+    margin: 0 auto 0.7em;
   }
 
   .article__body figcaption {
-    padding: 0 20px;
+    padding: 0;
   }
 }
-
 
 
 
