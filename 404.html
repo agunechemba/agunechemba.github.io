@@ -16,28 +16,212 @@
   <meta name="theme-color" content="#f7f9fb" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0c10" media="(prefers-color-scheme: dark)" />
 
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/partials.js" defer></script>
+  <style>
+    /* =========================================================
+       INLINED THEME — mirrors styles.css tokens + 404 block
+       ========================================================= */
+    :root {
+      color-scheme: light dark;
+
+      --bg: #f7f9fb;
+      --line: #e2e8f0;
+      --line-strong: #cbd5e1;
+      --text: #0d1524;
+      --body: #3a4759;
+      --muted: #5b6b80;
+      --accent: #047857;
+      --accent-hover: #036b4d;
+      --accent-soft: rgba(4, 120, 87, 0.09);
+      --accent-line: rgba(4, 120, 87, 0.35);
+      --on-accent: #ffffff;
+
+      --card-a: #ffffff;
+      --card-b: #fbfdfc;
+
+      --glow-a: rgba(4, 120, 87, 0.06);
+      --glow-b: rgba(79, 70, 229, 0.06);
+
+      --radius: 14px;
+      --maxw: 1080px;
+      --header-h: 64px;
+      --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0c10;
+        --line: #1f262f;
+        --line-strong: #303b48;
+        --text: #e9eef5;
+        --body: #cbd5e1;
+        --muted: #8a95a6;
+        --accent: #2ee6a8;
+        --accent-hover: #57f0bd;
+        --accent-soft: rgba(46, 230, 168, 0.12);
+        --accent-line: rgba(46, 230, 168, 0.45);
+        --on-accent: #04120d;
+
+        --card-a: rgba(255, 255, 255, 0.035);
+        --card-b: rgba(255, 255, 255, 0.012);
+
+        --glow-a: rgba(46, 230, 168, 0.10);
+        --glow-b: rgba(99, 102, 241, 0.10);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 16px);
+    }
+
+    body {
+      margin: 0;
+      padding-top: var(--header-h);
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(620px 320px at 12% -6%, var(--glow-a), transparent 70%),
+        radial-gradient(760px 420px at 92% -4%, var(--glow-b), transparent 70%);
+    }
+
+    /* Placeholder regions for the (unused) partials — kept subtle
+       so the page still reads as complete without partials.js. */
+    #site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--header-h);
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 75%, transparent);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      backdrop-filter: blur(14px) saturate(140%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    #site-footer {
+      border-top: 1px solid var(--line);
+      min-height: 72px;
+    }
+
+    /* =========================================================
+       404 PAGE
+       ========================================================= */
+    .error {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 90px 20px 110px;
+      text-align: center;
+      animation: rise 0.4s ease both;
+    }
+
+    .error__code {
+      margin: 0 0 6px;
+      font-family: var(--mono);
+      font-size: clamp(3.5rem, 16vw, 7rem);
+      line-height: 1;
+      letter-spacing: -0.04em;
+      font-weight: 750;
+      color: var(--accent);
+      opacity: 0.85;
+    }
+
+    .error__title {
+      margin: 0 0 14px;
+      font-size: clamp(1.6rem, 4.5vw, 2.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 750;
+    }
+    .error__title em { font-style: normal; color: var(--accent); }
+
+    .error__text {
+      max-width: 46ch;
+      margin: 0 auto 30px;
+      color: var(--muted);
+    }
+
+    .error__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .article__back {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .article__back:hover,
+    .article__back:focus-visible {
+      color: var(--accent);
+      border-color: var(--accent-line);
+      background: var(--accent-soft);
+    }
+    .article__back:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div id="site-header"></div>
+  <div id="site-header"></div>
 
-<main class="error">
-  <p class="error__code" aria-hidden="true">404</p>
-  <h1 class="error__title">This page went <em>missing.</em></h1>
-  <p class="error__text">
-    The link may be broken, or the page may have moved.
-    Let’s get you back on track.
-  </p>
-  <div class="error__actions">
-    <a class="article__back" href="https://agunechemba.github.io/">← Back to the blog</a>
-    <a class="article__back" href="https://agunechemba.github.io/projects.html">Browse projects</a>
-  </div>
-</main>
+  <main class="error">
+    <p class="error__code" aria-hidden="true">404</p>
+    <h1 class="error__title">This page went <em>missing.</em></h1>
+    <p class="error__text">
+      The link may be broken, or the page may have moved.
+      Let’s get you back on track.
+    </p>
+    <div class="error__actions">
+      <a class="article__back" href="https://agunechemba.github.io/">← Back to the blog</a>
+      <a class="article__back" href="https://agunechemba.github.io/projects.html">Browse projects</a>
+    </div>
+  </main>
 
-<div id="site-footer"></div>
+  <div id="site-footer"></div>
 
 </body>
 </html>
